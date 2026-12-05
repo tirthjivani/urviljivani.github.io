@@ -16,7 +16,6 @@ export const profile = {
 // Photos shown in a row under the name. Add more here; keep them the same aspect ratio.
 export const photos = [
   { src: 'urvil.jpg', alt: 'Urvil in sunglasses, petting a golden retriever under a tree' },
-  { src: 'urvil-friends.jpg', alt: 'Urvil with two friends at a café' },
   { src: 'urvil-sea.jpg', alt: 'Urvil at a wooden table on a cliff above the sea' },
 ]
 
