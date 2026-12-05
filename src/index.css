@@ -15,7 +15,7 @@
   --o-muted: 0.5;
   --o-label: 0.4;
 
-  --col: 35rem;          /* 560px content column */
+  --col: 42rem;          /* 672px content column */
   --gutter: 6rem;        /* gap between hanging label and column */
   --section-gap: 3.5rem; /* space either side of each divider */
 
@@ -328,7 +328,7 @@ ul { list-style: none; }
 }
 
 /* ---- Narrow screens: labels stack above their content ---- */
-@media (max-width: 72rem) {
+@media (max-width: 78rem) {
   .intro, .section, .footer { grid-template-columns: 1fr min(var(--col), 100%) 1fr; }
 
   .label {
