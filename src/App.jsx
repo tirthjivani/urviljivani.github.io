@@ -49,6 +49,12 @@ export default function App() {
           <p>
             {profile.location}. Set in Geist, built with React and Vite.
           </p>
+          <p className="credit">
+            Made by{' '}
+            <a href="https://tirthjivani.in" target="_blank" rel="noopener noreferrer">
+              Tirth Jivani
+            </a>
+          </p>
         </div>
       </footer>
     </main>
