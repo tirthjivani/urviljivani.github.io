@@ -353,8 +353,16 @@ ul { list-style: none; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 }
 
-/* ---- Credit line ---- */
-.credit { margin-top: 0.25rem; }
+/* ---- Footer row: credit left, place + local time right ---- */
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.clock { font-variant-numeric: tabular-nums; }
 
 .credit a {
   text-decoration: underline;

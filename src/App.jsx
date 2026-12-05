@@ -3,6 +3,7 @@ import Experience from './sections/Experience.jsx'
 import Projects from './sections/Projects.jsx'
 import Publications from './sections/Publications.jsx'
 import Elsewhere from './sections/Elsewhere.jsx'
+import LocalTime from './components/LocalTime.jsx'
 
 export default function App() {
   return (
@@ -45,15 +46,15 @@ export default function App() {
       <Elsewhere />
 
       <footer className="footer">
-        <div className="col">
-          <p>
-            {profile.location}. Set in Geist, built with React and Vite.
-          </p>
+        <div className="col footer-row">
           <p className="credit">
             Made by{' '}
             <a href="https://tirthjivani.in" target="_blank" rel="noopener noreferrer">
               Tirth Jivani
             </a>
+          </p>
+          <p className="place">
+            {profile.location} <span aria-hidden="true">·</span> <LocalTime />
           </p>
         </div>
       </footer>
